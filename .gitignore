@@ -8,3 +8,9 @@ worker/.dev.vars
 *.tsbuildinfo
 worker-configuration.d.ts
 dist/
+
+# OpenNext / Wrangler build output
+.open-next/
+.wrangler/
+.dev.vars
+!.env.production
